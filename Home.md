@@ -5,6 +5,6 @@ Welcome to the YonabePerl wiki!
 ## [おためしコース](TrialCourse)
     お試しコースのご案内
 
-## [WEB アプリ開発コース](WebAppCourse)
+## [WEB アプリ開発コース](Course/WebAppCourse)
     WEB アプリ開発コース
 
